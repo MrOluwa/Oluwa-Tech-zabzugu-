@@ -1,0 +1,8 @@
+{
+  "name": "Oluwa Tech - Digital Empowerment Hub",
+  "description": "A modern technology empowerment hub in Ghana providing world-class ICT training, web development, and IT services to transform beginners into innovators.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
